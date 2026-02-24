@@ -1,0 +1,14 @@
+# Backend (Spring Boot)
+todo-backend/target/
+todo-backend/.mvn/
+todo-backend/*.log
+
+# Frontend (React)
+todo-frontend/node_modules/
+todo-frontend/build/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
